@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- 添加reset.css以及index.css -->
+    <link rel="stylesheet" type="text/css" href="css/reset.css">
+    <link rel="stylesheet" type="text/css" href="css/index.css">
+    <title>望忆芸音乐</title>
+</head>
+<body>
+    <!-- top条 -->
+    <div class="top">
+        <div class="wrap">
+            <!-- logo -->
+            <h1 class="logo"></h1>
+            <!-- 导航栏 -->
+            <ul class="nav">
+                <li><a href="">发现音乐</a></li>
+                <li><a href="">我的音乐</a></li>
+                <li><a href="">关注</a></li>
+                <li><a href="https://music.163.com/store/product/" target="_blank">商城</a></li>
+                <li><a href="https://music.163.com/st/musician" target="_blank">音乐人</a></li>
+                <li><a href="https://music.163.com/st/ad-song/login" target="_blank">云推歌</a></li>
+                <li><a href="">下载客户端</a></li>
+            </ul>
+            <div class="login">
+                <a hidefocus="true" class="link">登录</a>
+            </div>
+            <a hidefocus="true" class="create" href="https://music.163.com/#/login?targetUrl=%2Fcreatorcenter/" target="_blank">创作者中心</a>
+            <!-- 搜索框 -->
+            <div class="search">
+                <input type="text" placeholder="音乐/视频/电台/用户" class="txt">
+            </div>
+        </div>
+    </div>
+    <!-- 红的导航 -->
+    <div class="top2">
+        <div class="wrap">
+            <!-- 导航栏 -->
+            <ul class="nav2">
+                <li><em>推荐</em></li>
+                <li><em >排行榜</em></li>
+                <li><em>歌单</em></li>
+                <li><em>主播电台</em></li>
+                <li><em>歌手</em></li>
+                <li><em>新碟上架</em></li>
+            </ul>
+        </div>
+    </div>
+    <!-- 轮播图 -->
+      <!-- banner的主体 -->
+      <div class="banner" id="banner">
+        <!-- 背景 -->
+        <div id="banner_bg" class="bg"></div>
+        <!-- 图片区域 -->
+        <section>
+            <!-- 图片显示 -->
+            <div id="banner_picture" class="picture">
+                <!-- 图片链接 -->
+                <a id="banner_link" href="#" class="link">
+                    <!-- 图片标签 -->
+                    <img id="banner_image" class="image" src="" alt="">
+                </a>
+            </div>
+            <!-- 当前选择指示点 -->
+            <div id="banner_select" class="select"></div>
+    
+            <!-- 左侧翻页 -->
+            <div id='banner_bt_left' class="bt left">
+                <!-- 字体图标：左箭头 -->
+                <i class="iconfont icon-Left"></i>
+            </div>
+            <!-- 右侧翻页 -->
+            <div id='banner_bt_right' class="bt right">
+                <!-- 字体图标：右箭头 -->
+                <i class="iconfont icon-Right"></i>
+            </div>
+             <!-- 下载客户端 -->
+             <div class="downlode">
+                <a href="" class="downlodebtn"></a>
+                <p>PC 安卓 iPhone WP iPad Mac 六大客户端</p>
+            </div>
+        </section>
+    </div>    
+    <!-- 主体模块 -->
+    <div class="main">
+        <!-- 主体模块左部分 -->
+        <div class="main-l">
+            <!-- 热门推荐 -->
+            <div class="main-l-top">
+                <!--热门推荐导航栏 -->
+                <div class="top-nav">
+                    <span class="top-nav-logo"></span>
+                    <a class="top-nav-l" href="javascript:;">热门推荐</a>
+                    <div class="top-nav-m">
+                        <a class="ft-u" hidefocus="true" href="javascript:;" >话语</a>
+                        <span>|</span>
+                        <a class="ft-u" hidefocus="true" href="javascript:;" >流行</a>
+                        <span>|</span>
+                        <a class="ft-u" hidefocus="true" href="javascript:;" >摇滚</a>
+                        <span>|</span>
+                        <a class="ft-u" hidefocus="true" href="javascript:;" >民谣</a>
+                        <span>|</span>
+                        <a class="ft-u" hidefocus="true" href="javascript:;" >电子</a>
+                    </div>
+                    <div class="top-nav-r ft-u">
+                        <a hidefocus="true" href="javascript:;" >更多</a>
+                        <i class="more-logo">&nbsp;</i>
+                    </div>
+                </div>
+                <!-- 热门推荐主体 -->
+                <div class="top-main">
+                    <ul class="top-main-news">
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图1.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量1008万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >bbillkinkinkinkin</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图2.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量430万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >ppkrittttttttttt</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图3.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量618万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >林祎凯凯凯凯</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图4.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量9万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >马群耀耀耀耀</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图5.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量618万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >forever╰(*°▽°*)╯</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图6.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量99万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >bkpp是真的</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图7.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量999万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >车到山前必有路</a>
+                            </p>
+                        </li>
+                        <li>
+                            <div class="news-a">
+                                <img src="./image/图8.jpg" alt="news">
+                                <div class="img-buttom">
+                                    <span class="img-buttom-l"></span>
+                                    <span class="img-buttom-m">播放量9999万</span>
+                                    <a class="img-buttom-r" hidefous="true" href="javascript:;"></a>
+                                </div>
+                            </div>
+                            <p>
+                                <a class="ft-u" hidefocus="true" href="javascript:;" >(●'◡'●)</a>
+                            </p>
+                        </li>
+                    </ul> 
+                </div>
+            </div>
+             <!-- 新碟上架 -->
+            <div class="m-l-middle">
+                <div class="top-nav">
+                    <!-- 导航栏 -->
+                    <span class="top-nav-logo"></span>
+                    <a class="top-nav-l" href="javascript:;">新碟上架</a> 
+                    <div class="top-nav-r">
+                        <a hidefocus="true" href="javascript:;" >更多</a>
+                        <i class="more-logo">&nbsp;</i>
+                    </div>
+                    <!-- 新碟上架主体 -->
+                <div class="middle-main">
+                      
+                    <img src="./image/新碟上架2.png" alt="">             
+                </div>
+                </div> 
+            </div>
+            <!-- 榜单 -->
+            <div class="m-l-bottom">
+                <!-- 导航栏 -->
+                <div class="top-nav">
+                    <span class="top-nav-logo"></span>
+                    <a class="top-nav-l" href="javascript:;">榜单</a> 
+                    <div class="top-nav-r">
+                        <a hidefocus="true" href="javascript:;" >更多</a>
+                        <i class="more-logo">&nbsp;</i>
+                    </div>
+                </div>
+                <!-- 主体 -->
+                <div class="b-content">
+                    <img src="./image/榜单.png" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- 主体模块右部分 -->
+        <div class="main-r">
+            <!-- 右部分顶部登录 -->
+            <div class="mr-top">
+                <p>登录网易云音乐，可以享受无限收藏的乐趣，并且无限同步到手机</p>
+                <a hidefocus="true" href="javascript:;" >用户登录</a>
+            </div>
+            <!-- 右部分歌手注册部分 -->
+            <div class="mr-middle">
+                <h3>
+                    <span>入驻歌手</span>
+                    <a hidefocus="true" href="javascript:;">查看全部></a>
+                </h3>
+                <ul>
+                    <li>
+                        <img src="./image/图图1.jpg" alt="">
+                        <div class="li-content">
+                            <h4>
+                            <span><strong>小猪的好朋友</strong></span>
+                            </h4>  
+                            <p>可爱的创作人</p>
+                        </div>  
+                    </li>
+                    <li>
+                        <img src="./image/图图2.jpg" alt="">
+                        <div class="li-content">
+                            <h4>
+                            <span><strong>小羊的好朋友</strong></span>
+                            </h4>  
+                            <p>可爱的创作人</p>
+                        </div>  
+                    </li>
+                    <li>
+                        <img src="./image/图图3.jpg" alt="">
+                        <div class="li-content">
+                            <h4>
+                            <span><strong>抱小熊的小羊</strong></span>
+                            </h4>  
+                            <p>呆呆的歌手</p>
+                        </div>  
+                    </li>
+                    <li>
+                        <img src="./image/图图4.jpg" alt="">
+                        <div class="li-content">
+                            <h4>
+                            <span><strong>戴围脖的小羊</strong></span>
+                            </h4>  
+                            <p>爱干净的singer</p>
+                        </div>  
+                    </li>
+                    <li>
+                        <img src="./image/图图5.jpg" alt="">
+                        <div class="li-content">
+                            <h4>
+                            <span><strong>过生日的小羊</strong></span>
+                            </h4>  
+                            <p>全世界最快乐的singer</p>
+                        </div>  
+                    </li>
+                </ul>
+                <div class="ask">
+                    <a class="a-content" hidefocus="true" href="javascript:;" >
+                        <i>申请成为网易音乐人</i>
+                    </a>
+                </div>
+            </div>
+            <!-- 右侧热门主播 -->
+            <div class="mr-bottom">
+                <h3>热门主播</h3>
+                <ul>
+                    <li>
+                        <img src="./image/图图图1.jpg" alt="莫非定律">
+                        <div class="lc">
+                            <h4>
+                            <span class=".ft-u">喜羊羊</span>
+                            </h4>  
+                            <p>羊村智慧担当</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="./image/图图图2.jpg" alt="莫非定律">
+                        <div class="lc">
+                            <h4>
+                            <span class=".ft-u">美羊羊</span>
+                            </h4>  
+                            <p>羊村颜值担当</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="./image/图图图3.jpg" alt="莫非定律">
+                        <div class="lc">
+                            <h4>
+                            <span class=".ft-u">懒羊羊</span>
+                            </h4>  
+                            <p>羊村可爱担当</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="./image/图图图4.jpg" alt="莫非定律">
+                        <div class="lc">
+                            <h4>
+                            <span class=".ft-u">慢羊羊</span>
+                            </h4>  
+                            <p>羊村速度担当</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- 尾部 -->
+    <div class="g-ft">
+        <div class="g-ft-set">
+            <div class="l-ft">
+                <div class="links">
+                    <a href="javascript:;">服务条款</a>
+                    <span class="line">|</span>
+                    <a href="javascript:;">隐私政策</a>
+                    <span class="line">|</span>
+                    <a href="javascript:;">儿童隐私政策</a>
+                    <span class="line">|</span>
+                    <a href="javascript:;">版权投诉指引</a>
+                    <span class="line">|</span>
+                    <a href="javascript:;">意见反馈</a>
+                    <span class="line">|</span>
+                </div>
+                <div class="sup-copyright">
+                    <span>小海马公司版权所有©1997-2021&nbsp&nbsp</span>
+                    <a href="javascript:;">bkpp守护者有限公司运营：鲁网文[2023] 1106-203号</a>
+                </div>
+                <div class="mid-copyright">
+                    <span>违法和不良信息举报电话:0123-789101112&nb&nb举报邮箱:</span>
+                    <a href="javascript:;">3707@123.com</a>
+                </div>
+                <div class="sub-copyright">
+                    <a href="javascript:;">鲁B2-20031106-20  工业和信息化部备an管理系统网站&nb&nb</a>
+                    <a href="javascript:;" class="police">
+                        <span class="police-text"> 9876543210号</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+
+    /* ******************
+     *  通用变量
+     * ******************/
+
+    // 当前轮播图编号
+    let currentIndex = -1;
+    // 自动翻转定时器
+    let bannerTimer = null;
+
+    /* ******************
+     *  轮播图的图片地址与链接信息
+     * ******************/
+
+    let links = [
+        { 'image': './image/1.jpg', 'target': '#1' },
+        { 'image': './image/2.png', 'target': '#2' },
+        { 'image': './image/3.png', 'target': '#3' },
+        { 'image': './image/4.png', 'target': '#4' }
+    ];
+
+    /* ******************
+     *  找到要操作的元素
+     * ******************/
+
+    let banner = document.getElementById('banner');
+    let bannerBG = document.getElementById('banner_bg');
+    let bannerPicture = document.getElementById('banner_picture');
+    let bannerLink = document.getElementById('banner_link');
+    let bannerImage = document.getElementById('banner_image');
+    let bannerSelect = document.getElementById('banner_select');
+    let bannerBTLeft = document.getElementById('banner_bt_left');
+    let bannerBTRight = document.getElementById('banner_bt_right');
+
+    /* ******************
+     *  轮播图选择动作方法
+     * ******************/
+
+    // 选择
+    // index 为编号 从0开始
+    let select = (index) => {
+
+        // 停止自动播放
+        banner_stop();
+
+        // 转数字
+        index = Number(index);
+
+        // 越界超过 最大数量 links越界，直接返回
+        if (index >= links.length) {
+            return;
+        }
+
+        // 选中当前已选中的的直接返回
+        if (currentIndex == index) {
+            return;
+        }
+
+        // 取消当前的指示点选中状态
+        if (currentIndex > -1) {
+            bannerSelect.children[currentIndex].classList.remove('checked');
+        }
+
+        // 变更当前轮播图编号
+        currentIndex = index;
+
+        // 找到当前元素
+        currentLink = links[currentIndex];
+        // 背景变化
+        bannerBG.style.backgroundImage = 'url(' + currentLink.image + ')';
+        // 前景变化
+        bannerImage.setAttribute('src', currentLink.image);
+        // 链接变化
+        bannerLink.setAttribute('href', currentLink.target);
+
+        // 增加新的指示点选中状态
+        bannerSelect.children[currentIndex].classList.add('checked');
+
+    }
+
+    // 选择（自动）
+    // index 为编号 从0到links.length - 1
+    let auto_select = (index) => {
+
+        // 转数字
+        index = Number(index);
+
+        // 越界超过 最大数量 links越界，直接返回
+        if (index >= links.length) {
+            return;
+        }
+
+        // 选中当前已选中的的直接返回
+        if (currentIndex == index) {
+            return;
+        }
+
+        // 取消当前的指示点选中状态
+        bannerSelect.children[currentIndex].classList.remove('checked');
+
+        // 变更当前轮播图编号
+        currentIndex = index;
+
+        // 找到当前元素
+        currentLink = links[currentIndex];
+
+        // 前景图片，第一步调整过度时间为1s
+        bannerImage.style.transition = 'opacity 0.5s ease-in 0s';
+        // 前景图片，第二步调整不透明度到0.2
+        bannerImage.style.opacity = 0.2;
+
+        // 第三步延迟变换img图片，并重新定义透明度以及过度时间和过渡方式
+        setTimeout(() => {
+            // 背景变化
+            bannerBG.style.backgroundImage = 'url(' + currentLink.image + ')';
+            // 前景变化
+            bannerImage.setAttribute('src', currentLink.image);
+            // 链接变化
+            bannerLink.setAttribute('href', currentLink.target);
+            // 不透明度变化
+            bannerImage.style.transition = 'opacity 0.5s ease-out 0s';
+            bannerImage.style.opacity = 1;
+            
+            // 增加新的指示点选中状态
+            // 如果已经通过手动点击了选中则此处不再执行
+            if (!document.querySelector('.banner .checked')) {
+                bannerSelect.children[currentIndex].style.transition = 'background-color .5s';
+                bannerSelect.children[currentIndex].classList.add('checked');
+            }
+        }, 500);
+
+    }
+
+    /* ******************
+    *  自动翻转播放与停止
+    * ******************/
+
+    // 播放
+    let banner_play = () => {
+        // 3000 执行1次，这里与右翻逻辑一致
+        bannerTimer = setInterval(() => {
+            // 获取新的index
+            let index = currentIndex + 1;
+            // 右翻越界等于最左侧元素
+            if (index >= links.length) {
+                index = 0;
+            }
+            // 加载新图片（这里选择自动，增加切换效果）
+            auto_select(index);
+        }, 3000);
+    }
+
+    // 停止
+    let banner_stop = () => {
+        if (bannerTimer) {
+            clearInterval(bannerTimer);
+            bannerTimer = null;
+        }
+    }
+
+    /* ******************
+    *  页面初始化方法
+    * ******************/
+
+    let init = () => {
+
+        // 动态生成选择指示点
+        for (let index = 0; index < links.length; index++) {
+            // 创建A元素
+            let item = document.createElement('a');
+            // 修改属性
+            item.setAttribute('class', 'item');
+            item.setAttribute('href', '#');
+            item.setAttribute('data-index', index);
+            // 追加元素
+            bannerSelect.appendChild(item);
+        }
+
+        // 选择第一个元素显示
+        select(0);
+
+        // 绑定事件
+        bind();
+
+        // 自动翻转播放
+        banner_play();
+    }
+
+    /* ******************
+     * 事件绑定方法
+     * ******************/
+
+    let bind = () => {
+
+        // 左翻页事件监听
+        bannerBTLeft.addEventListener('click', () => {
+            // 获取新的index
+            let index = currentIndex - 1;
+            // 左翻越界等于最右元素
+            if (index < 0) {
+                index = links.length - 1;
+            }
+            // 加载新图片
+            select(index);
+        });
+
+        // 右翻页事件监听
+        bannerBTRight.addEventListener('click', () => {
+            // 获取新的index
+            let index = currentIndex + 1;
+            // 右翻越界等于最左侧元素
+            if (index >= links.length) {
+                index = 0;
+            }
+            // 加载新图片
+            select(index);
+        });
+
+        // 绑定select选择指示点的点击事件
+        for (const key in bannerSelect.children) {
+            if (bannerSelect.children.hasOwnProperty(key)) {
+                const element = bannerSelect.children[key];
+                element.addEventListener('click', function (e) {
+                    // 取消点击跳转
+                    e.preventDefault();
+                    // 跳转到当前指示点中data-index所指定的图片
+                    select(e.target.dataset.index);
+                });
+            }
+        }
+
+        // 绑定鼠标移入事件
+        banner.addEventListener('mouseover', (e) => {
+            // 防止鼠标从子元素移出时触发
+            if (e.relatedTarget && banner.compareDocumentPosition(e.relatedTarget) == 10) {
+                banner_stop();
+            }
+        });
+
+        // 绑定鼠标移出事件
+        banner.addEventListener('mouseout', (e) => {
+            // 防止鼠标从子元素移出时触发
+            if (e.relatedTarget && banner.compareDocumentPosition(e.relatedTarget) == 10) {
+                banner_play();
+            }
+        });
+
+        // 绑定鼠标移动事件
+        banner.addEventListener('mousemove', (e) => {
+            banner_stop();
+        });
+
+    }
+
+    /* ******************
+     *  页面加载
+     * ******************/
+
+    // 页面加载完毕
+    window.addEventListener('load', () => {
+        // 初始化方法
+        init();
+    });
+    </script>
+</body>
+</html>
